@@ -51,6 +51,7 @@ updates:
       - "/lightdash"
       - "/linkml"
       - "/microsoft"
+      - "/neo4j"
       - "/nvidia"
       - "/omni"
       - "/ontology"

@@ -72,6 +72,10 @@ converter/microsoft:
   - changed-files:
       - any-glob-to-any-file: 'microsoft/**'
 
+converter/neo4j:
+  - changed-files:
+      - any-glob-to-any-file: 'neo4j/**'
+
 converter/nvidia:
   - changed-files:
       - any-glob-to-any-file: 'nvidia/**'
